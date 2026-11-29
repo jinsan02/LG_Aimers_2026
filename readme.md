@@ -20,7 +20,7 @@ EXAONE 1.2B의 가중치 정밀도와 문맥 길이를 바꿔 제한된 GPU에�
 
 ## 3. 기술 스택
 
-![Python](https://img.shields.io/badge/Python-34465A?style=flat-square) ![vLLM](https://img.shields.io/badge/vLLM-34465A?style=flat-square) ![FP8](https://img.shields.io/badge/FP8-34465A?style=flat-square) ![AWQ](https://img.shields.io/badge/AWQ-34465A?style=flat-square)
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" height="28" alt=""> **Python** <img src="https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-light.png" height="28" alt=""> **vLLM** ![FP8](https://img.shields.io/badge/FP8-34465A?style=flat-square) ![AWQ](https://img.shields.io/badge/AWQ-34465A?style=flat-square)
 
 ## 4. WBS
 
@@ -47,7 +47,7 @@ flowchart LR
 
 ## 7. 주요 프로시저
 
-![시스템 구성](https://raw.githubusercontent.com/jinsan02/LG_Aimers_2026/419b167ec95bdcd7272a97182740c74252ec62bc/docs/img/two_versions.svg)
+![시스템 구성](docs/img/two_versions.svg)
 
 [Wiki · 기능 하나의 데이터 흐름](https://github.com/jinsan02/LG_Aimers_2026/wiki/Portfolio-Guide#데이터-흐름)
 
@@ -55,7 +55,7 @@ flowchart LR
 
 팀 최종 115위/628팀. v37 FP8 제출은 Public 0.6153749319, 평가 시간 9분 45초였습니다. v58은 내부 후속 버전입니다.
 
-![제출 기록에서 확인할 수 있는 점수 변화입니다.](https://raw.githubusercontent.com/jinsan02/LG_Aimers_2026/419b167ec95bdcd7272a97182740c74252ec62bc/docs/img/scores.svg)
+![제출 기록에서 확인할 수 있는 점수 변화입니다.](docs/img/scores.svg)
 
 제출 기록에서 확인할 수 있는 점수 변화입니다.
 
